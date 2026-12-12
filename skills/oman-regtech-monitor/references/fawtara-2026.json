@@ -1,0 +1,17 @@
+{
+  "authority": "Oman Tax Authority (OTA)",
+  "legal_basis": "Decision No. 189/2026 (Official Gazette No. 1660, 9 Aug 2026)",
+  "technical_standard": "Peppol 5-Corner Model — PINT OM Billing / Self-Billing & Oman TDD v1.0.1 (XML UBL 2.1 / PDF/A-3)",
+  "phases": [
+    {"phase": "Pilot", "date": "2026-08-01", "scope": "100 selected large taxpayers (voluntary readiness phase)"},
+    {"phase": "Phase 1 Mandatory", "date": "2027-04-01", "scope": "VAT-registered taxable persons with annual supplies > OMR 5,000,000"},
+    {"phase": "Phase 2 Mandatory", "date": "2027-10-01", "scope": "VAT-registered taxable persons with annual supplies <= OMR 5,000,000 (SMEs)"},
+    {"phase": "Government Entities", "date": "TBC", "scope": "Government institutions (separate OTA confirmation pending)"}
+  ],
+  "sla_rules": {
+    "B2B": "Real-time transmission via OTA-accredited service provider",
+    "B2C": "Within 24 hours with mandatory QR code on human-readable invoice",
+    "archiving_years": 10,
+    "non_vat_registered": "Out of scope unless voluntarily/mandatorily VAT registered"
+  }
+}

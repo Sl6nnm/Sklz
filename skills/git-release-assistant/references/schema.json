@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GitReleaseReport",
+  "type": "object",
+  "required": ["repository", "branch", "is_clean", "current_version", "suggested_version", "bump_type", "commit_count", "commits", "markdown_changelog"],
+  "properties": {
+    "repository": { "type": "string" },
+    "branch": { "type": "string" },
+    "is_clean": { "type": "boolean" },
+    "current_version": { "type": "string" },
+    "suggested_version": { "type": "string" },
+    "bump_type": { "type": "string", "enum": ["major", "minor", "patch", "none"] },
+    "commit_count": { "type": "integer", "minimum": 0 },
+    "commits": { "type": "array" },
+    "markdown_changelog": { "type": "string" }
+  }
+}
